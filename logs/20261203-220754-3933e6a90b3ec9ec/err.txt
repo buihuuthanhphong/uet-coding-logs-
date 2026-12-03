@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o97yb94v\main.py", line 7
+    fib(n)= fib(n-1) +fib(n-2)
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wwbec_is\main.py", line 7
+    fib(n)= fib(n-1) +fib(n-2)
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yjrd6xcc\main.py", line 7
+    fib(n)= fib(n-1) +fib(n-2)
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d33phss6\main.py", line 7
+    fib(n)= fib(n-1) +fib(n-2)
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o65ype26\main.py", line 7
+    fib(n)= fib(n-1) +fib(n-2)
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7931u7l4\main.py", line 7
+    fib(n)= fib(n-1) +fib(n-2)
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w9717w8h\main.py", line 7
+    fib(n)= fib(n-1) +fib(n-2)
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?

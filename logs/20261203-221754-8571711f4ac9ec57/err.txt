@@ -1,0 +1,81 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-37du5ux2\main.py", line 21, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-37du5ux2\main.py", line 12, in uses_all
+    req= req.lower()
+         ^^^
+UnboundLocalError: cannot access local variable 'req' where it is not associated with a value
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kw6hkn5i\main.py", line 21, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kw6hkn5i\main.py", line 12, in uses_all
+    req= req.lower()
+         ^^^
+UnboundLocalError: cannot access local variable 'req' where it is not associated with a value
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5tsdvzf_\main.py", line 21, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5tsdvzf_\main.py", line 12, in uses_all
+    req= req.lower()
+         ^^^
+UnboundLocalError: cannot access local variable 'req' where it is not associated with a value
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z8p0rwsd\main.py", line 21, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z8p0rwsd\main.py", line 12, in uses_all
+    req= req.lower()
+         ^^^
+UnboundLocalError: cannot access local variable 'req' where it is not associated with a value
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n4syayq4\main.py", line 21, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n4syayq4\main.py", line 12, in uses_all
+    req= req.lower()
+         ^^^
+UnboundLocalError: cannot access local variable 'req' where it is not associated with a value
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-90ew5o5h\main.py", line 21, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-90ew5o5h\main.py", line 12, in uses_all
+    req= req.lower()
+         ^^^
+UnboundLocalError: cannot access local variable 'req' where it is not associated with a value
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fv_i5smg\main.py", line 21, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fv_i5smg\main.py", line 12, in uses_all
+    req= req.lower()
+         ^^^
+UnboundLocalError: cannot access local variable 'req' where it is not associated with a value
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lh8ekwv4\main.py", line 21, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lh8ekwv4\main.py", line 12, in uses_all
+    req= req.lower()
+         ^^^
+UnboundLocalError: cannot access local variable 'req' where it is not associated with a value
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x3ji8p5w\main.py", line 21, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x3ji8p5w\main.py", line 12, in uses_all
+    req= req.lower()
+         ^^^
+UnboundLocalError: cannot access local variable 'req' where it is not associated with a value

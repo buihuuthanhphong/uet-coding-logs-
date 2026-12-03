@@ -1,0 +1,80 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yfprl24j\main.py", line 11, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yfprl24j\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yfprl24j\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yfprl24j\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  [Previous line repeated 996 more times]
+RecursionError: maximum recursion depth exceeded
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xbhd1hl9\main.py", line 11, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xbhd1hl9\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xbhd1hl9\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xbhd1hl9\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  [Previous line repeated 996 more times]
+RecursionError: maximum recursion depth exceeded
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-21_s_ijc\main.py", line 11, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-21_s_ijc\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-21_s_ijc\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-21_s_ijc\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  [Previous line repeated 996 more times]
+RecursionError: maximum recursion depth exceeded
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-10zttklq\main.py", line 11, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-10zttklq\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-10zttklq\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-10zttklq\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  [Previous line repeated 996 more times]
+RecursionError: maximum recursion depth exceeded
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2egwkzj6\main.py", line 11, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2egwkzj6\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2egwkzj6\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2egwkzj6\main.py", line 7, in fib
+    fib(n)== fib(n-1) +fib(n-2)
+    ~~~^^^
+  [Previous line repeated 996 more times]
+RecursionError: maximum recursion depth exceeded

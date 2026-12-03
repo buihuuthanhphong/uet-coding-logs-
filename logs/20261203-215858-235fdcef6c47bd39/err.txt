@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-brb6yw8v\main.py", line 11, in <module>
+    print(is_perfect_number(x))
+          ~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-brb6yw8v\main.py", line 4, in is_perfect_number
+    if n%i ==0:
+       ^
+NameError: name 'n' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g1eabzbf\main.py", line 11, in <module>
+    print(is_perfect_number(x))
+          ~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g1eabzbf\main.py", line 4, in is_perfect_number
+    if n%i ==0:
+       ^
+NameError: name 'n' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-onn5lvot\main.py", line 11, in <module>
+    print(is_perfect_number(x))
+          ~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-onn5lvot\main.py", line 4, in is_perfect_number
+    if n%i ==0:
+       ^
+NameError: name 'n' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pglhabav\main.py", line 11, in <module>
+    print(is_perfect_number(x))
+          ~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pglhabav\main.py", line 4, in is_perfect_number
+    if n%i ==0:
+       ^
+NameError: name 'n' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vzo4ixhy\main.py", line 11, in <module>
+    print(is_perfect_number(x))
+          ~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vzo4ixhy\main.py", line 4, in is_perfect_number
+    if n%i ==0:
+       ^
+NameError: name 'n' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zztbkvxq\main.py", line 11, in <module>
+    print(is_perfect_number(x))
+          ~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zztbkvxq\main.py", line 4, in is_perfect_number
+    if n%i ==0:
+       ^
+NameError: name 'n' is not defined
