@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zufwxz5a\main.py", line 9
+    name2=a[i+1] if i<n else name2=a[0]
+    ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ijq43rqx\main.py", line 9
+    name2=a[i+1] if i<n else name2=a[0]
+    ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8bqj88ei\main.py", line 9
+    name2=a[i+1] if i<n else name2=a[0]
+    ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ag4vkkzu\main.py", line 9
+    name2=a[i+1] if i<n else name2=a[0]
+    ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q338o_j7\main.py", line 9
+    name2=a[i+1] if i<n else name2=a[0]
+    ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

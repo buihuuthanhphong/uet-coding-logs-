@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bs2t6i9u\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bs2t6i9u\main.py", line 2, in process_scores
+    a = [v for k,v in data.items()]
+                      ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u8cmv71q\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u8cmv71q\main.py", line 2, in process_scores
+    a = [v for k,v in data.items()]
+                      ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bojn7j11\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bojn7j11\main.py", line 2, in process_scores
+    a = [v for k,v in data.items()]
+                      ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-alivayw0\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-alivayw0\main.py", line 2, in process_scores
+    a = [v for k,v in data.items()]
+                      ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_98cll7r\main.py", line 13, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_98cll7r\main.py", line 2, in process_scores
+    a = [v for k,v in data.items()]
+                      ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'

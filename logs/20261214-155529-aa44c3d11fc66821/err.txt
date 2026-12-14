@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9i9rc659\main.py", line 2
+    a = int(input().split()))
+                            ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sann3a_3\main.py", line 2
+    a = int(input().split()))
+                            ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k8htocqi\main.py", line 2
+    a = int(input().split()))
+                            ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wrgxmrfm\main.py", line 2
+    a = int(input().split()))
+                            ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mea_v778\main.py", line 2
+    a = int(input().split()))
+                            ^
+SyntaxError: unmatched ')'
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i25ihcej\main.py", line 2
+    a = int(input().split()))
+                            ^
+SyntaxError: unmatched ')'
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-598_qqa9\main.py", line 2
+    a = int(input().split()))
+                            ^
+SyntaxError: unmatched ')'
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lb9rk0gh\main.py", line 2
+    a = int(input().split()))
+                            ^
+SyntaxError: unmatched ')'
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3edq8za6\main.py", line 2
+    a = int(input().split()))
+                            ^
+SyntaxError: unmatched ')'
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nwcg6pcs\main.py", line 2
+    a = int(input().split()))
+                            ^
+SyntaxError: unmatched ')'
+=== #11 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-s9qz9p6a\main.py", line 2
+    a = int(input().split()))
+                            ^
+SyntaxError: unmatched ')'

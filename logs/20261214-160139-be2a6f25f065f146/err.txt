@@ -1,0 +1,55 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u_xd6lwo\main.py", line 2, in <module>
+    a = list(int,input().split())
+TypeError: list expected at most 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-l_a7owtq\main.py", line 2, in <module>
+    a = list(int,input().split())
+TypeError: list expected at most 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fb_0fujo\main.py", line 2, in <module>
+    a = list(int,input().split())
+TypeError: list expected at most 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_cbrzxfw\main.py", line 2, in <module>
+    a = list(int,input().split())
+TypeError: list expected at most 1 argument, got 2
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-disen3hx\main.py", line 2, in <module>
+    a = list(int,input().split())
+TypeError: list expected at most 1 argument, got 2
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h04lgkiw\main.py", line 2, in <module>
+    a = list(int,input().split())
+TypeError: list expected at most 1 argument, got 2
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4782uqh7\main.py", line 2, in <module>
+    a = list(int,input().split())
+TypeError: list expected at most 1 argument, got 2
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kp_e286f\main.py", line 2, in <module>
+    a = list(int,input().split())
+TypeError: list expected at most 1 argument, got 2
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5bjym31c\main.py", line 2, in <module>
+    a = list(int,input().split())
+TypeError: list expected at most 1 argument, got 2
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k40eijuy\main.py", line 2, in <module>
+    a = list(int,input().split())
+TypeError: list expected at most 1 argument, got 2
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kwlck5j0\main.py", line 2, in <module>
+    a = list(int,input().split())
+TypeError: list expected at most 1 argument, got 2

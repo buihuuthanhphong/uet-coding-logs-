@@ -1,0 +1,11 @@
+[
+  {
+    "run": 1,
+    "start": "2026-12-14T16:34:24.381",
+    "duration_s": 0.055,
+    "timeout_s": 3,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  }
+]

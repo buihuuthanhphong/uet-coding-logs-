@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d383olzb\main.py", line 6, in <module>
+    for i in range(a,b,2) and i %2 !=0:
+                              ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-asi_mx5z\main.py", line 6, in <module>
+    for i in range(a,b,2) and i %2 !=0:
+                              ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-575untjy\main.py", line 6, in <module>
+    for i in range(a,b,2) and i %2 !=0:
+                              ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p16q7pqu\main.py", line 6, in <module>
+    for i in range(a,b,2) and i %2 !=0:
+                              ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-27r7eitq\main.py", line 6, in <module>
+    for i in range(a,b,2) and i %2 !=0:
+                              ^
+NameError: name 'i' is not defined. Did you mean: 'id'?

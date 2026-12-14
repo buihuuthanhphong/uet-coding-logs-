@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e6fqroqt\main.py", line 9
+    return dtb:.2f,ten
+                ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vrl6pkpj\main.py", line 9
+    return dtb:.2f,ten
+                ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-atxt5oob\main.py", line 9
+    return dtb:.2f,ten
+                ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v85dyxay\main.py", line 9
+    return dtb:.2f,ten
+                ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q8wir826\main.py", line 9
+    return dtb:.2f,ten
+                ^
+SyntaxError: invalid decimal literal

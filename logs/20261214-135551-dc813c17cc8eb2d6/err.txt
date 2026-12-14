@@ -23,3 +23,28 @@ SyntaxError: expected ':'
     def bubble_sort(arr:list,x:int ) 
                                      ^
 SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n3zijog4\main.py", line 1
+    def bubble_sort(arr:list,x:int ) 
+                                     ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-a9y7v5kt\main.py", line 1
+    def bubble_sort(arr:list,x:int ) 
+                                     ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2vhtstzn\main.py", line 1
+    def bubble_sort(arr:list,x:int ) 
+                                     ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-s3jgdyol\main.py", line 1
+    def bubble_sort(arr:list,x:int ) 
+                                     ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gfm7ktqx\main.py", line 1
+    def bubble_sort(arr:list,x:int ) 
+                                     ^
+SyntaxError: expected ':'

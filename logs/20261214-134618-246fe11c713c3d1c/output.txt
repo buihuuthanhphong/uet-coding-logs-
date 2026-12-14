@@ -38,3 +38,13 @@
 1 xuat hien nhieu nhat, som nhat, 4 lan
 === #20 ===
 4 xuat hien nhieu nhat, som nhat, 5 lan
+=== #21 ===
+2 xuat hien nhieu nhat, som nhat, 3 lan
+=== #22 ===
+1 xuat hien nhieu nhat, som nhat, 3 lan
+=== #23 ===
+10 xuat hien nhieu nhat, som nhat, 4 lan
+=== #24 ===
+1 xuat hien nhieu nhat, som nhat, 4 lan
+=== #25 ===
+4 xuat hien nhieu nhat, som nhat, 5 lan

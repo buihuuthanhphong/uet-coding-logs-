@@ -1,0 +1,8 @@
+=== #1 ===
+<list_reverseiterator object at 0x000001B988830070>
+=== #2 ===
+Not found
+=== #3 ===
+<list_reverseiterator object at 0x00000207C4B700A0>
+=== #4 ===
+<list_reverseiterator object at 0x0000012B4DE800A0>

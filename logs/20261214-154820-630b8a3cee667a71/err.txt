@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-llfmyac2\main.py", line 11, in <module>
+    print(process_scores(data))
+                         ^^^^
+NameError: name 'data' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8xdopyzl\main.py", line 11, in <module>
+    print(process_scores(data))
+                         ^^^^
+NameError: name 'data' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q4p9zwmz\main.py", line 11, in <module>
+    print(process_scores(data))
+                         ^^^^
+NameError: name 'data' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8fui92bd\main.py", line 11, in <module>
+    print(process_scores(data))
+                         ^^^^
+NameError: name 'data' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-48dsvxfv\main.py", line 11, in <module>
+    print(process_scores(data))
+                         ^^^^
+NameError: name 'data' is not defined

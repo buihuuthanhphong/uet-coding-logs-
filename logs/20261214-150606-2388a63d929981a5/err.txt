@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vndfqboo\main.py", line 2
+    TB=((a1+b1+c1)+(a2+b2)*2+a3*3))/10
+                                  ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7cv_q4ly\main.py", line 2
+    TB=((a1+b1+c1)+(a2+b2)*2+a3*3))/10
+                                  ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-56rhge90\main.py", line 2
+    TB=((a1+b1+c1)+(a2+b2)*2+a3*3))/10
+                                  ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1cs1g4nw\main.py", line 2
+    TB=((a1+b1+c1)+(a2+b2)*2+a3*3))/10
+                                  ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j1kwn9bv\main.py", line 2
+    TB=((a1+b1+c1)+(a2+b2)*2+a3*3))/10
+                                  ^
+SyntaxError: unmatched ')'
