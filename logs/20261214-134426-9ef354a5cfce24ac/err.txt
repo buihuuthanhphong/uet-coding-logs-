@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m9kagn5u\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+TypeError: xuat_hien() missing 1 required positional argument: 'x'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vf7qks13\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+TypeError: xuat_hien() missing 1 required positional argument: 'x'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k00yce85\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+TypeError: xuat_hien() missing 1 required positional argument: 'x'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y169n528\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+TypeError: xuat_hien() missing 1 required positional argument: 'x'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9q91lr0t\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+TypeError: xuat_hien() missing 1 required positional argument: 'x'

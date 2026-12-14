@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4fno4s55\main.py", line 7, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4fno4s55\main.py", line 3, in bubble_sort
+    if arr[i] > arr[i+1]:
+                ~~~^^^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-njmydx_2\main.py", line 7, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-njmydx_2\main.py", line 3, in bubble_sort
+    if arr[i] > arr[i+1]:
+                ~~~^^^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-emvq7djf\main.py", line 7, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-emvq7djf\main.py", line 3, in bubble_sort
+    if arr[i] > arr[i+1]:
+                ~~~^^^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-szqgj9gr\main.py", line 7, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-szqgj9gr\main.py", line 3, in bubble_sort
+    if arr[i] > arr[i+1]:
+                ~~~^^^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p8ketqpr\main.py", line 7, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p8ketqpr\main.py", line 3, in bubble_sort
+    if arr[i] > arr[i+1]:
+                ~~~^^^^^
+IndexError: list index out of range

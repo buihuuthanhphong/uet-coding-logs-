@@ -1,0 +1,18 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-k6v57jbp\main.py", line 5, in <module>
+    b['positive']+=1
+    ~^^^^^^^^^^^^
+KeyError: 'positive'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-8wieolo3\main.py", line 5, in <module>
+    b['positive']+=1
+    ~^^^^^^^^^^^^
+KeyError: 'positive'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-5lwl4jc7\main.py", line 5, in <module>
+    b['positive']+=1
+    ~^^^^^^^^^^^^
+KeyError: 'positive'

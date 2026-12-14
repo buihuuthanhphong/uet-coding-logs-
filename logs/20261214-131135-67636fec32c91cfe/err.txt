@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yremezzw\main.py", line 1
+    def binary_search(arr, left, right, target)
+                                               ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sx_q5ude\main.py", line 1
+    def binary_search(arr, left, right, target)
+                                               ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n4k8dlhs\main.py", line 1
+    def binary_search(arr, left, right, target)
+                                               ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tawz2u_b\main.py", line 1
+    def binary_search(arr, left, right, target)
+                                               ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vxu9wfwz\main.py", line 1
+    def binary_search(arr, left, right, target)
+                                               ^
+SyntaxError: expected ':'

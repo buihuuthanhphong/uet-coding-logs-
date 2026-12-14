@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g0x40cel\main.py", line 7, in <module>
+    x = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vnsbhlvu\main.py", line 7, in <module>
+    x = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7i97w14w\main.py", line 7, in <module>
+    x = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-evryub9v\main.py", line 7, in <module>
+    x = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vyrmw4sw\main.py", line 7, in <module>
+    x = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line

@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q9lhnxb5\main.py", line 1, in <module>
+    a = dict(input().split())
+ValueError: dictionary update sequence element #0 has length 5; 2 is required
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zt4tviwq\main.py", line 1, in <module>
+    a = dict(input().split())
+ValueError: dictionary update sequence element #0 has length 5; 2 is required
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5t8_9gef\main.py", line 1, in <module>
+    a = dict(input().split())
+ValueError: dictionary update sequence element #0 has length 5; 2 is required
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r0cuuj_c\main.py", line 1, in <module>
+    a = dict(input().split())
+ValueError: dictionary update sequence element #0 has length 5; 2 is required

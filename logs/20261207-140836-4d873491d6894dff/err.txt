@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0u9l1753\main.py", line 5, in <module>
+    d['positives'] = d['positives'] +1
+                     ^
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8b58f8b6\main.py", line 7, in <module>
+    d['zeros'] = d['zeros'] + 1
+                 ^
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-81hw_k7_\main.py", line 9, in <module>
+    d['negatives'] = d['negatives'] +1
+                     ^
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-adhoifn8\main.py", line 5, in <module>
+    d['positives'] = d['positives'] +1
+                     ^
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x1dzgrf0\main.py", line 5, in <module>
+    d['positives'] = d['positives'] +1
+                     ^
+NameError: name 'd' is not defined. Did you mean: 'id'?

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jupwo5_n\main.py", line 4
+    c,d = item.split(:)
+                     ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7325c06s\main.py", line 4
+    c,d = item.split(:)
+                     ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-eahf59ai\main.py", line 4
+    c,d = item.split(:)
+                     ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-df6qoc9r\main.py", line 4
+    c,d = item.split(:)
+                     ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jpx38m6_\main.py", line 4
+    c,d = item.split(:)
+                     ^
+SyntaxError: invalid syntax

@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gomg0bc7\main.py", line 2, in <module>
+    a= eval(input())
+  File "<string>", line 1
+    apple 3
+          ^
+SyntaxError: invalid syntax
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1meb95mr\main.py", line 2, in <module>
+    a= eval(input())
+  File "<string>", line 1
+    a 1
+      ^
+SyntaxError: invalid syntax
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-25gitxup\main.py", line 2, in <module>
+    a= eval(input())
+  File "<string>", line 1
+    a 1
+      ^
+SyntaxError: invalid syntax
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ky_3tr0t\main.py", line 3, in <module>
+    x = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b6bee4hd\main.py", line 2, in <module>
+    a= eval(input())
+  File "<string>", line 1, in <module>
+NameError: name 'x' is not defined

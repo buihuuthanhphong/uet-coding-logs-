@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qq1ez622\main.py", line 13, in <module>
+    records.append((a[0]),int(a(1)))
+                              ~^^^
+TypeError: 'list' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1sjgm4t6\main.py", line 13, in <module>
+    records.append((a[0]),int(a(1)))
+                              ~^^^
+TypeError: 'list' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zvvjbn51\main.py", line 13, in <module>
+    records.append((a[0]),int(a(1)))
+                              ~^^^
+TypeError: 'list' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ji81rdnq\main.py", line 13, in <module>
+    records.append((a[0]),int(a(1)))
+                              ~^^^
+TypeError: 'list' object is not callable

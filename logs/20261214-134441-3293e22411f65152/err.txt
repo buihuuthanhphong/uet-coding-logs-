@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_sdmmhp8\main.py", line 1
+    def xuat_hien(arr:list)
+                           ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zh4ws_oy\main.py", line 1
+    def xuat_hien(arr:list)
+                           ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vpzzw3gz\main.py", line 1
+    def xuat_hien(arr:list)
+                           ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mc3uxtcb\main.py", line 1
+    def xuat_hien(arr:list)
+                           ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e5s7tz29\main.py", line 1
+    def xuat_hien(arr:list)
+                           ^
+SyntaxError: expected ':'

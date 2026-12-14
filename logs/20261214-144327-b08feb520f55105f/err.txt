@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mxdi9yc6\main.py", line 7, in <module>
+    c={a[i]:int(a[i+1])for i in range(0,n,2)}
+            ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5d4a05h9\main.py", line 7, in <module>
+    c={a[i]:int(a[i+1])for i in range(0,n,2)}
+            ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-euen1ot_\main.py", line 7, in <module>
+    c={a[i]:int(a[i+1])for i in range(0,n,2)}
+            ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-svik6gr3\main.py", line 7, in <module>
+    c={a[i]:int(a[i+1])for i in range(0,n,2)}
+            ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-tyiq9ha6\main.py", line 4, in <module>
+    if a[i]>0:
+       ^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-l2ubxpko\main.py", line 4, in <module>
+    if a[i]>0:
+       ^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-qmquwp4g\main.py", line 4, in <module>
+    if a[i]>0:
+       ^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-8jeyzm6c\main.py", line 4, in <module>
+    if a[i]>0:
+       ^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-hbzwegly\main.py", line 4, in <module>
+    if a[i]>0:
+       ^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'

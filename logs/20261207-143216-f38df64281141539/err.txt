@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pze_3ia3\main.py", line 1, in <module>
+    a = eval(input().split())
+TypeError: eval() arg 1 must be a string, bytes or code object
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zz8wthas\main.py", line 1, in <module>
+    a = eval(input().split())
+TypeError: eval() arg 1 must be a string, bytes or code object
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-22yf0a6l\main.py", line 1, in <module>
+    a = eval(input().split())
+TypeError: eval() arg 1 must be a string, bytes or code object
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pd_y_oak\main.py", line 1, in <module>
+    a = eval(input().split())
+TypeError: eval() arg 1 must be a string, bytes or code object
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qup9q0c1\main.py", line 1, in <module>
+    a = eval(input().split())
+TypeError: eval() arg 1 must be a string, bytes or code object

@@ -1,0 +1,6 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_79loxvx\main.py", line 5, in <module>
+    b.append(a[i-k])
+             ~^^^^^
+IndexError: tuple index out of range

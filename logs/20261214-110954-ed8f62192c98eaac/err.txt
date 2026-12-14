@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-yv_jwz4t\main.py", line 8, in <module>
+    print(sorted(eval(b.items())))
+                 ~~~~^^^^^^^^^^^
+TypeError: eval() arg 1 must be a string, bytes or code object
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-7v_gme6y\main.py", line 8, in <module>
+    print(sorted(eval(b.items())))
+                 ~~~~^^^^^^^^^^^
+TypeError: eval() arg 1 must be a string, bytes or code object
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ts9fng3f\main.py", line 8, in <module>
+    print(sorted(eval(b.items())))
+                 ~~~~^^^^^^^^^^^
+TypeError: eval() arg 1 must be a string, bytes or code object
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-hhy718_l\main.py", line 8, in <module>
+    print(sorted(eval(b.items())))
+                 ~~~~^^^^^^^^^^^
+TypeError: eval() arg 1 must be a string, bytes or code object
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-wt7vvx2c\main.py", line 8, in <module>
+    print(sorted(eval(b.items())))
+                 ~~~~^^^^^^^^^^^
+TypeError: eval() arg 1 must be a string, bytes or code object

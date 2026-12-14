@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0t6164gg\main.py", line 4, in <module>
+    c,d = item.split(":")
+    ^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rlyomr69\main.py", line 4, in <module>
+    c,d = item.split(":")
+    ^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wxachy4z\main.py", line 4, in <module>
+    c,d = item.split(":")
+    ^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i1yorz6k\main.py", line 4, in <module>
+    c,d = item.split(":")
+    ^^^
+ValueError: not enough values to unpack (expected 2, got 1)

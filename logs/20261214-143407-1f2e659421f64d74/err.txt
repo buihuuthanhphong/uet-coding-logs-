@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w6vcui8z\main.py", line 10, in <module>
+    print(sum_scores_by_course(b))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w6vcui8z\main.py", line 3, in sum_scores_by_course
+    for course,score in records:
+        ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h4dydfke\main.py", line 10, in <module>
+    print(sum_scores_by_course(b))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h4dydfke\main.py", line 3, in sum_scores_by_course
+    for course,score in records:
+        ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r864rfm4\main.py", line 10, in <module>
+    print(sum_scores_by_course(b))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r864rfm4\main.py", line 3, in sum_scores_by_course
+    for course,score in records:
+        ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nw_7xame\main.py", line 10, in <module>
+    print(sum_scores_by_course(b))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nw_7xame\main.py", line 3, in sum_scores_by_course
+    for course,score in records:
+        ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kmuyjnyr\main.py", line 10, in <module>
+    print(sum_scores_by_course(b))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kmuyjnyr\main.py", line 3, in sum_scores_by_course
+    for course,score in records:
+        ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)

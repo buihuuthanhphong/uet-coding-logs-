@@ -1,0 +1,18 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ddw5rkx5\main.py", line 14, in <module>
+    print (binary_search(arr,x))
+           ~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ddw5rkx5\main.py", line 5, in binary_search
+    if arr[mid] == target:
+       ~~~^^^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v2nhhppn\main.py", line 14, in <module>
+    print (binary_search(arr,x))
+           ~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v2nhhppn\main.py", line 5, in binary_search
+    if arr[mid] == target:
+       ~~~^^^^^
+IndexError: list index out of range

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t5a0jvcv\main.py", line 6, in <module>
+    b[i] = c
+    ~^^^
+IndexError: list assignment index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-axbsm8dz\main.py", line 6, in <module>
+    b[i] = c
+    ~^^^
+IndexError: list assignment index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4vk7ek7j\main.py", line 6, in <module>
+    b[i] = c
+    ~^^^
+IndexError: list assignment index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-oo5bnzar\main.py", line 6, in <module>
+    b[i] = c
+    ~^^^
+IndexError: list assignment index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nqcv94fi\main.py", line 6, in <module>
+    b[i] = c
+    ~^^^
+IndexError: list assignment index out of range

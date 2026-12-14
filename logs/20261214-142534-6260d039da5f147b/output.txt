@@ -1,0 +1,8 @@
+=== #1 ===
+{'name': 'Nguyen Van A', 'age': 2011}
+=== #2 ===
+{'name': 'Donald Trump', 'age': 2019}
+=== #3 ===
+{'name': 'Nguyen Dinh Bac', 'age': 2025}
+=== #4 ===
+{'name': 'MU Vo Dich', 'age': 2024}

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9p_egge1\main.py", line 13, in <module>
+    print (binary_search(arr))
+           ~~~~~~~~~~~~~^^^^^
+TypeError: binary_search() missing 3 required positional arguments: 'left', 'right', and 'target'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-64dysffw\main.py", line 13, in <module>
+    print (binary_search(arr))
+           ~~~~~~~~~~~~~^^^^^
+TypeError: binary_search() missing 3 required positional arguments: 'left', 'right', and 'target'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-52f7sxdv\main.py", line 13, in <module>
+    print (binary_search(arr))
+           ~~~~~~~~~~~~~^^^^^
+TypeError: binary_search() missing 3 required positional arguments: 'left', 'right', and 'target'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cx45pcbn\main.py", line 13, in <module>
+    print (binary_search(arr))
+           ~~~~~~~~~~~~~^^^^^
+TypeError: binary_search() missing 3 required positional arguments: 'left', 'right', and 'target'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qhqr73y_\main.py", line 13, in <module>
+    print (binary_search(arr))
+           ~~~~~~~~~~~~~^^^^^
+TypeError: binary_search() missing 3 required positional arguments: 'left', 'right', and 'target'

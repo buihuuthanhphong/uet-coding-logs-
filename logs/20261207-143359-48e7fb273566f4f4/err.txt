@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r9c6qi15\main.py", line 8
+    print(dict(b.items())
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-14s72v1z\main.py", line 8
+    print(dict(b.items())
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w4z4ixyd\main.py", line 8
+    print(dict(b.items())
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-blt609kv\main.py", line 8
+    print(dict(b.items())
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wzgcxonj\main.py", line 8
+    print(dict(b.items())
+         ^
+SyntaxError: '(' was never closed

@@ -1,0 +1,27 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7qlpijm8\main.py", line 9, in <module>
+    print(count_occurrences(arr,x))
+          ~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7qlpijm8\main.py", line 4, in count_occurrences
+    if arr[c] ==x:
+       ~~~^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d4im06eb\main.py", line 9, in <module>
+    print(count_occurrences(arr,x))
+          ~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d4im06eb\main.py", line 4, in count_occurrences
+    if arr[c] ==x:
+       ~~~^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wh7uuiye\main.py", line 9, in <module>
+    print(count_occurrences(arr,x))
+          ~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wh7uuiye\main.py", line 4, in count_occurrences
+    if arr[c] ==x:
+       ~~~^^^
+IndexError: list index out of range

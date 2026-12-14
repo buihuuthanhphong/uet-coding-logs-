@@ -1,0 +1,33 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dbdgimq5\main.py", line 15, in <module>
+    print(sum_scores_by_course(*records))
+          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: sum_scores_by_course() takes 1 positional argument but 3 were given
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bvrxf8do\main.py", line 15, in <module>
+    print(sum_scores_by_course(*records))
+          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: sum_scores_by_course() missing 1 required positional argument: 'records'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jy1kn6b5\main.py", line 15, in <module>
+    print(sum_scores_by_course(*records))
+          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jy1kn6b5\main.py", line 3, in sum_scores_by_course
+    for course,score in records:
+        ^^^^^^^^^^^^
+TypeError: cannot unpack non-iterable int object
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-snhf_oj5\main.py", line 15, in <module>
+    print(sum_scores_by_course(*records))
+          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: sum_scores_by_course() takes 1 positional argument but 2 were given
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-eqftjok4\main.py", line 15, in <module>
+    print(sum_scores_by_course(*records))
+          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: sum_scores_by_course() takes 1 positional argument but 4 were given

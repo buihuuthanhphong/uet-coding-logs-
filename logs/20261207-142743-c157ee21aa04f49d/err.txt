@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fh9zvkds\main.py", line 8, in <module>
+    b[c] = [d]
+    ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pr5h4vof\main.py", line 8, in <module>
+    b[c] = [d]
+    ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-50cngp_s\main.py", line 4, in <module>
+    c,d = item.split(":")
+    ^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mq0kqdw6\main.py", line 8, in <module>
+    b[c] = [d]
+    ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6ggt3k4o\main.py", line 8, in <module>
+    b[c] = [d]
+    ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-htmoxkum\main.py", line 8, in <module>
+    b[c] = [d]
+    ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-phbyf12u\main.py", line 8, in <module>
+    b[c] = [d]
+    ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-86iu2ap_\main.py", line 4, in <module>
+    c,d = item.split(":")
+    ^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vjb6pdet\main.py", line 8, in <module>
+    b[c] = [d]
+    ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yr1lcvp0\main.py", line 8, in <module>
+    b[c] = [d]
+    ~^^^
+TypeError: list indices must be integers or slices, not str

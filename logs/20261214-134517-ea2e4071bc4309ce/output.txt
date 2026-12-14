@@ -1,0 +1,10 @@
+=== #1 ===
+5 xuat hien nhieu nhat, som nhat, 5 lan
+=== #2 ===
+10 xuat hien nhieu nhat, som nhat, 10 lan
+=== #3 ===
+12 xuat hien nhieu nhat, som nhat, 14 lan
+=== #4 ===
+2 xuat hien nhieu nhat, som nhat, 5 lan
+=== #5 ===
+4 xuat hien nhieu nhat, som nhat, 8 lan

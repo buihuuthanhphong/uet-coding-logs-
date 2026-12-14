@@ -1,0 +1,40 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-52alalyx\main.py", line 9, in <module>
+    print(*bubble_sort(arr))
+           ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-52alalyx\main.py", line 2, in bubble_sort
+    n = len(arr)
+TypeError: object of type 'map' has no len()
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e6z3nlwu\main.py", line 9, in <module>
+    print(*bubble_sort(arr))
+           ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e6z3nlwu\main.py", line 2, in bubble_sort
+    n = len(arr)
+TypeError: object of type 'map' has no len()
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ji1obhcl\main.py", line 9, in <module>
+    print(*bubble_sort(arr))
+           ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ji1obhcl\main.py", line 2, in bubble_sort
+    n = len(arr)
+TypeError: object of type 'map' has no len()
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-57ot7hhp\main.py", line 9, in <module>
+    print(*bubble_sort(arr))
+           ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-57ot7hhp\main.py", line 2, in bubble_sort
+    n = len(arr)
+TypeError: object of type 'map' has no len()
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vd93xwh6\main.py", line 9, in <module>
+    print(*bubble_sort(arr))
+           ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vd93xwh6\main.py", line 2, in bubble_sort
+    n = len(arr)
+TypeError: object of type 'map' has no len()

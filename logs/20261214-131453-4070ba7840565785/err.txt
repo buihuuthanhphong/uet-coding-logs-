@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-prizpded\main.py", line 14
+    print (binary_search(arr,x+))
+                               ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wtgohzgh\main.py", line 14
+    print (binary_search(arr,x+))
+                               ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-33sd0d3n\main.py", line 14
+    print (binary_search(arr,x+))
+                               ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w34vbp76\main.py", line 14
+    print (binary_search(arr,x+))
+                               ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jqucvjlz\main.py", line 14
+    print (binary_search(arr,x+))
+                               ^
+SyntaxError: invalid syntax

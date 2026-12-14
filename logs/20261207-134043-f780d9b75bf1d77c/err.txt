@@ -1,0 +1,6 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p3paz9yy\main.py", line 7, in <module>
+    b.append(a[i-k])
+             ~^^^^^
+IndexError: list index out of range

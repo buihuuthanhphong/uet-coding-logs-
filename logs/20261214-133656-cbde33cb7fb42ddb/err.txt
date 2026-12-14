@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qgo6g8s0\main.py", line 9, in <module>
+    print(*bubble_sort(arr))
+                       ^^^
+NameError: name 'arr' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_xqeckd0\main.py", line 9, in <module>
+    print(*bubble_sort(arr))
+                       ^^^
+NameError: name 'arr' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-a6fqk78j\main.py", line 9, in <module>
+    print(*bubble_sort(arr))
+                       ^^^
+NameError: name 'arr' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fa9a2oki\main.py", line 9, in <module>
+    print(*bubble_sort(arr))
+                       ^^^
+NameError: name 'arr' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-99vm_pg2\main.py", line 9, in <module>
+    print(*bubble_sort(arr))
+                       ^^^
+NameError: name 'arr' is not defined

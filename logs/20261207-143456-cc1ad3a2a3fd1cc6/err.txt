@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vk65ot97\main.py", line 9, in <module>
+    print(dict(sorted(b)))
+          ~~~~^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wkjvav82\main.py", line 9, in <module>
+    print(dict(sorted(b)))
+          ~~~~^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-76ei0n8r\main.py", line 9, in <module>
+    print(dict(sorted(b)))
+          ~~~~^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1d_x7ybq\main.py", line 9, in <module>
+    print(dict(sorted(b)))
+          ~~~~^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j_lyw1lc\main.py", line 9, in <module>
+    print(dict(sorted(b)))
+          ~~~~^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kxl_w1qc\main.py", line 9, in <module>
+    print(dict(sorted(b)))
+          ~~~~^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kfct3aq5\main.py", line 9, in <module>
+    print(dict(sorted(b)))
+          ~~~~^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6upxii0v\main.py", line 9, in <module>
+    print(dict(sorted(b)))
+          ~~~~^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_6hgw_w4\main.py", line 9, in <module>
+    print(dict(sorted(b)))
+          ~~~~^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ysqz9112\main.py", line 9, in <module>
+    print(dict(sorted(b)))
+          ~~~~^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required

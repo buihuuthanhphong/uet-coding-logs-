@@ -1,0 +1,12 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4j95sf3u\main.py", line 5, in <module>
+    b.append(a[i-k])
+             ~^^^^^
+IndexError: tuple index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2stxk20h\main.py", line 5, in <module>
+    b.append(a[i-k])
+             ~^^^^^
+IndexError: tuple index out of range

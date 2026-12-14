@@ -1,0 +1,10 @@
+a = input().split()
+b = input().split()
+for item in a:
+  c,d = item.split(":")
+  if c in b:
+    b[c].append(d)
+  else:
+    b[c] = [d]
+print(b)
+    

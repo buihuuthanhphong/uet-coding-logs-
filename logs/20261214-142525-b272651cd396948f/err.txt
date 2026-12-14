@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g69nzrr0\main.py", line 4, in <module>
+    tuoi = current_year - sinh_nhat[2]
+           ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'str'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-19wivxgp\main.py", line 4, in <module>
+    tuoi = current_year - sinh_nhat[2]
+           ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'str'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gfnf68ff\main.py", line 4, in <module>
+    tuoi = current_year - sinh_nhat[2]
+           ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'str'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wocggjdy\main.py", line 4, in <module>
+    tuoi = current_year - sinh_nhat[2]
+           ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'str'

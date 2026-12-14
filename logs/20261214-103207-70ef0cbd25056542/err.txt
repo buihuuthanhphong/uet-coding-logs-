@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-wezepmog\main.py", line 1
+    a = eval(input(:))
+                   ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-95f_gfof\main.py", line 1
+    a = eval(input(:))
+                   ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vvi14s8x\main.py", line 1
+    a = eval(input(:))
+                   ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ii7umwuh\main.py", line 1
+    a = eval(input(:))
+                   ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_wcxp5ty\main.py", line 1
+    a = eval(input(:))
+                   ^
+SyntaxError: invalid syntax

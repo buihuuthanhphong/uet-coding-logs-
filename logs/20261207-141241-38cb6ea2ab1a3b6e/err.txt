@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0ge2aky7\main.py", line 3, in <module>
+    print(a(0),a(n),reversed(a))
+          ~^^^
+TypeError: 'tuple' object is not callable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pykfq7di\main.py", line 3, in <module>
+    print(a(0),a(n),reversed(a))
+          ~^^^
+TypeError: 'tuple' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-unslwctm\main.py", line 3, in <module>
+    print(a(0),a(n),reversed(a))
+          ~^^^
+TypeError: 'tuple' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1aiigwdj\main.py", line 3, in <module>
+    print(a(0),a(n),reversed(a))
+          ~^^^
+TypeError: 'tuple' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-04krradu\main.py", line 3, in <module>
+    print(a(0),a(n),reversed(a))
+          ~^^^
+TypeError: 'tuple' object is not callable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zd4fixtj\main.py", line 3, in <module>
+    print(a(0),a(n),reversed(a))
+          ~^^^
+TypeError: 'tuple' object is not callable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5fu2cpmz\main.py", line 3, in <module>
+    print(a(0),a(n),reversed(a))
+          ~^^^
+TypeError: 'tuple' object is not callable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d92n6m0p\main.py", line 3, in <module>
+    print(a(0),a(n),reversed(a))
+          ~^^^
+TypeError: 'tuple' object is not callable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_arkxryd\main.py", line 3, in <module>
+    print(a(0),a(n),reversed(a))
+          ~^^^
+TypeError: 'tuple' object is not callable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5ql65n83\main.py", line 3, in <module>
+    print(a(0),a(n),reversed(a))
+          ~^^^
+TypeError: 'tuple' object is not callable

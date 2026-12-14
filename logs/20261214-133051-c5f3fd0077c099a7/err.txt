@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-oet7hqzt\main.py", line 2, in <module>
+    n = len(arr)
+TypeError: object of type 'map' has no len()
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_230_kes\main.py", line 2, in <module>
+    n = len(arr)
+TypeError: object of type 'map' has no len()
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u6xppnmx\main.py", line 2, in <module>
+    n = len(arr)
+TypeError: object of type 'map' has no len()
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qkuejhnm\main.py", line 2, in <module>
+    n = len(arr)
+TypeError: object of type 'map' has no len()
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ja7hf8ij\main.py", line 2, in <module>
+    n = len(arr)
+TypeError: object of type 'map' has no len()

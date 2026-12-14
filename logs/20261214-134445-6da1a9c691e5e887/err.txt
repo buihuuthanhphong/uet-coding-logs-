@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-brubmx1s\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-brubmx1s\main.py", line 9, in xuat_hien
+    lan_xuat_hien = max(a.value)
+                        ^^^^^^^
+AttributeError: 'dict' object has no attribute 'value'. Did you mean '.values' instead of '.value'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3wa269h1\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3wa269h1\main.py", line 9, in xuat_hien
+    lan_xuat_hien = max(a.value)
+                        ^^^^^^^
+AttributeError: 'dict' object has no attribute 'value'. Did you mean '.values' instead of '.value'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b3ib_gzt\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b3ib_gzt\main.py", line 9, in xuat_hien
+    lan_xuat_hien = max(a.value)
+                        ^^^^^^^
+AttributeError: 'dict' object has no attribute 'value'. Did you mean '.values' instead of '.value'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qmf7sqf1\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qmf7sqf1\main.py", line 9, in xuat_hien
+    lan_xuat_hien = max(a.value)
+                        ^^^^^^^
+AttributeError: 'dict' object has no attribute 'value'. Did you mean '.values' instead of '.value'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-en5vo9hx\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-en5vo9hx\main.py", line 9, in xuat_hien
+    lan_xuat_hien = max(a.value)
+                        ^^^^^^^
+AttributeError: 'dict' object has no attribute 'value'. Did you mean '.values' instead of '.value'?

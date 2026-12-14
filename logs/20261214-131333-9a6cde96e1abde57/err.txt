@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-69kvm78l\main.py", line 14, in <module>
+    print (binary_search(arr,x))
+           ~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-69kvm78l\main.py", line 5, in binary_search
+    if a[mid] == target:
+       ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ok8gst55\main.py", line 14, in <module>
+    print (binary_search(arr,x))
+           ~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ok8gst55\main.py", line 5, in binary_search
+    if a[mid] == target:
+       ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yoa32l9l\main.py", line 14, in <module>
+    print (binary_search(arr,x))
+           ~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yoa32l9l\main.py", line 5, in binary_search
+    if a[mid] == target:
+       ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-od6_4vcy\main.py", line 14, in <module>
+    print (binary_search(arr,x))
+           ~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-od6_4vcy\main.py", line 5, in binary_search
+    if a[mid] == target:
+       ^
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p82bn98x\main.py", line 14, in <module>
+    print (binary_search(arr,x))
+           ~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p82bn98x\main.py", line 5, in binary_search
+    if a[mid] == target:
+       ^
+NameError: name 'a' is not defined

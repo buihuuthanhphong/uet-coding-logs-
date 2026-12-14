@@ -1,0 +1,6 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6liu_j4k\main.py", line 14, in <module>
+    print(b)
+          ^
+NameError: name 'b' is not defined

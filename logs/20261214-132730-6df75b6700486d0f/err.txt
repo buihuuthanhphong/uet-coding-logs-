@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nmrw1y4o\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nmrw1y4o\main.py", line 3, in bubble_sort
+    for j in range(len(a)-1-i):
+                       ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_laqxuei\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_laqxuei\main.py", line 3, in bubble_sort
+    for j in range(len(a)-1-i):
+                       ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pfstiyxr\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pfstiyxr\main.py", line 3, in bubble_sort
+    for j in range(len(a)-1-i):
+                       ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cdpfs3bz\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cdpfs3bz\main.py", line 3, in bubble_sort
+    for j in range(len(a)-1-i):
+                       ^
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-17ga8d2g\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-17ga8d2g\main.py", line 3, in bubble_sort
+    for j in range(len(a)-1-i):
+                       ^
+NameError: name 'a' is not defined

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9lpc7blh\main.py", line 6
+    arr[j], arr[j]+1 =arr[j+1],arr[j]
+            ^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-npcbu8t4\main.py", line 6
+    arr[j], arr[j]+1 =arr[j+1],arr[j]
+            ^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-av6m67ix\main.py", line 6
+    arr[j], arr[j]+1 =arr[j+1],arr[j]
+            ^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y4k8w070\main.py", line 6
+    arr[j], arr[j]+1 =arr[j+1],arr[j]
+            ^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pw9ejmj7\main.py", line 6
+    arr[j], arr[j]+1 =arr[j+1],arr[j]
+            ^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?

@@ -1,0 +1,6 @@
+a = input().split()
+b = []
+for i in range (0,len(a)):
+  if a[i] not in b:
+    b.append(a[i])
+print(b*)

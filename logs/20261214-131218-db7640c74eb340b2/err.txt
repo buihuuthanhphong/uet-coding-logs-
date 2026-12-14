@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-s7zrmiio\main.py", line 13, in <module>
+    print (binary_search(a,0,0,x))
+                         ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-02_ano93\main.py", line 13, in <module>
+    print (binary_search(a,0,0,x))
+                         ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ob3ohetf\main.py", line 13, in <module>
+    print (binary_search(a,0,0,x))
+                         ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lwsh118p\main.py", line 13, in <module>
+    print (binary_search(a,0,0,x))
+                         ^
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mc81cion\main.py", line 13, in <module>
+    print (binary_search(a,0,0,x))
+                         ^
+NameError: name 'a' is not defined

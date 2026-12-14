@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w95diz59\main.py", line 4, in <module>
+    tuoi = current_year - a[1]
+                          ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g6dey18n\main.py", line 4, in <module>
+    tuoi = current_year - a[1]
+                          ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_k863kn3\main.py", line 4, in <module>
+    tuoi = current_year - a[1]
+                          ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3cbrm17g\main.py", line 4, in <module>
+    tuoi = current_year - a[1]
+                          ^
+NameError: name 'a' is not defined

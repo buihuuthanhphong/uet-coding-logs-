@@ -1,0 +1,40 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bibii4bq\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bibii4bq\main.py", line 9, in xuat_hien
+    lan_xuat_hien = max(a.values)
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ur_q58uf\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ur_q58uf\main.py", line 9, in xuat_hien
+    lan_xuat_hien = max(a.values)
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x5k1ckzg\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x5k1ckzg\main.py", line 9, in xuat_hien
+    lan_xuat_hien = max(a.values)
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7fdvyjjd\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7fdvyjjd\main.py", line 9, in xuat_hien
+    lan_xuat_hien = max(a.values)
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9bm0jr66\main.py", line 14, in <module>
+    print(xuat_hien(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9bm0jr66\main.py", line 9, in xuat_hien
+    lan_xuat_hien = max(a.values)
+TypeError: 'builtin_function_or_method' object is not iterable

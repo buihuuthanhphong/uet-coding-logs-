@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2j8s01on\main.py", line 5, in <module>
+    b.append(a[i])
+               ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rnh2qj_2\main.py", line 5, in <module>
+    b.append(a[i])
+               ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lysh1uw5\main.py", line 5, in <module>
+    b.append(a[i])
+               ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4_x2rjpx\main.py", line 5, in <module>
+    b.append(a[i])
+               ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-61hthkw5\main.py", line 5, in <module>
+    b.append(a[i])
+               ^
+NameError: name 'i' is not defined. Did you mean: 'id'?

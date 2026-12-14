@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-z7klz3vw\main.py", line 6
+    elif:a[i]<0:
+        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-tfvg_jv3\main.py", line 6
+    elif:a[i]<0:
+        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-mtvsfeqb\main.py", line 6
+    elif:a[i]<0:
+        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-wd05gyy1\main.py", line 6
+    elif:a[i]<0:
+        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-3u1pkct_\main.py", line 6
+    elif:a[i]<0:
+        ^
+SyntaxError: invalid syntax

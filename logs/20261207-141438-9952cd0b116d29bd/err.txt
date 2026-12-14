@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tgcskhnx\main.py", line 3
+    print(a[0],a[n-1],tuple(reversed(a))
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-taudgnoi\main.py", line 3
+    print(a[0],a[n-1],tuple(reversed(a))
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fy3bgt9o\main.py", line 3
+    print(a[0],a[n-1],tuple(reversed(a))
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4j8nyp4t\main.py", line 3
+    print(a[0],a[n-1],tuple(reversed(a))
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2hgfq9ud\main.py", line 3
+    print(a[0],a[n-1],tuple(reversed(a))
+         ^
+SyntaxError: '(' was never closed

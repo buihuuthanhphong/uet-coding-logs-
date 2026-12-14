@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qbjc9czf\main.py", line 4
+    print(a(0) a(n) reversed(a))
+          ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sa2smsqv\main.py", line 4
+    print(a(0) a(n) reversed(a))
+          ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-koqrevk_\main.py", line 4
+    print(a(0) a(n) reversed(a))
+          ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b66_8fpy\main.py", line 4
+    print(a(0) a(n) reversed(a))
+          ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hv89_ias\main.py", line 4
+    print(a(0) a(n) reversed(a))
+          ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

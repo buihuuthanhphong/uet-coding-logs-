@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-zogem8kr\main.py", line 1
+    def count(x)
+                ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-sagidndm\main.py", line 1
+    def count(x)
+                ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-0k6b5a3u\main.py", line 1
+    def count(x)
+                ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-gbnsjo4a\main.py", line 1
+    def count(x)
+                ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-wepxtgp6\main.py", line 1
+    def count(x)
+                ^
+SyntaxError: expected ':'

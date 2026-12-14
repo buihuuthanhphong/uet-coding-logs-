@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-2rcv8aqw\main.py", line 9
+    print(b,\nc)
+             ^
+SyntaxError: unexpected character after line continuation character
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ecqiy684\main.py", line 9
+    print(b,\nc)
+             ^
+SyntaxError: unexpected character after line continuation character
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-7cwnp9oy\main.py", line 9
+    print(b,\nc)
+             ^
+SyntaxError: unexpected character after line continuation character
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-tuei9a47\main.py", line 9
+    print(b,\nc)
+             ^
+SyntaxError: unexpected character after line continuation character
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-xaszatjb\main.py", line 9
+    print(b,\nc)
+             ^
+SyntaxError: unexpected character after line continuation character

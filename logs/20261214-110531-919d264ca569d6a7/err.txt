@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-tf3kiui8\main.py", line 3, in <module>
+    for c,d in a.item():
+               ^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean '.items' instead of '.item'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-xxdj7r93\main.py", line 3, in <module>
+    for c,d in a.item():
+               ^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean '.items' instead of '.item'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-6mbhsfcr\main.py", line 3, in <module>
+    for c,d in a.item():
+               ^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean '.items' instead of '.item'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-jmzkvsap\main.py", line 3, in <module>
+    for c,d in a.item():
+               ^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean '.items' instead of '.item'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-qxhs23ul\main.py", line 3, in <module>
+    for c,d in a.item():
+               ^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean '.items' instead of '.item'?

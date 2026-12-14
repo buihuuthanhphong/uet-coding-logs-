@@ -1,0 +1,1 @@
+d = tuple(input())

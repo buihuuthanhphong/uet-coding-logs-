@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-npsap8qr\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z6epiqiu\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-a337a1zc\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qoets3rm\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9uglmkk8\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r7hnlwts\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ld6m96l_\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-edf06ll3\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uwd63o8i\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fw_0h7hm\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3i4zf_zj\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b1l_vv84\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-63d31gx8\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fw24ai1p\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-et_d0l1y\main.py", line 3, in <module>
+    print(a(0),a(n),tuple(reversed(a)))
+          ~^^^
+TypeError: 'list' object is not callable

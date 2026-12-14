@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6v_u3mbi\main.py", line 2, in <module>
+    sinh_nhat = int(input().split("-"))
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lq3_y6d_\main.py", line 2, in <module>
+    sinh_nhat = int(input().split("-"))
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qzu84sp4\main.py", line 2, in <module>
+    sinh_nhat = int(input().split("-"))
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xfmnvs2z\main.py", line 2, in <module>
+    sinh_nhat = int(input().split("-"))
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
