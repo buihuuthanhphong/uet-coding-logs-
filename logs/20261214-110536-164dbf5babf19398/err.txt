@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-h82gapkk\main.py", line 4, in <module>
+    c,d = item.split(":")
+          ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-c2_o32km\main.py", line 4, in <module>
+    c,d = item.split(":")
+          ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-7sbc8u7r\main.py", line 4, in <module>
+    c,d = item.split(":")
+          ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-njj45ln8\main.py", line 4, in <module>
+    c,d = item.split(":")
+          ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?

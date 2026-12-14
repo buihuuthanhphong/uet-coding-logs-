@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vawu9qo2\main.py", line 7, in <module>
+    b.append(a[i].a[j])
+             ^^^^^^
+AttributeError: 'int' object has no attribute 'a'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-8l7ink5n\main.py", line 7, in <module>
+    b.append(a[i].a[j])
+             ^^^^^^
+AttributeError: 'int' object has no attribute 'a'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-sn60hrv6\main.py", line 7, in <module>
+    b.append(a[i].a[j])
+             ^^^^^^
+AttributeError: 'int' object has no attribute 'a'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-g05k1i7t\main.py", line 7, in <module>
+    b.append(a[i].a[j])
+             ^^^^^^
+AttributeError: 'int' object has no attribute 'a'

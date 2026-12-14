@@ -1,0 +1,18 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-7jhy9f66\main.py", line 5, in <module>
+    b[c] = b[c] + [d]
+           ~~~~~^~~~~
+TypeError: unsupported operand type(s) for +: 'int' and 'list'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ew75zd2e\main.py", line 5, in <module>
+    b[c] = b[c] + [d]
+           ~~~~~^~~~~
+TypeError: unsupported operand type(s) for +: 'int' and 'list'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-evwzvhvh\main.py", line 5, in <module>
+    b[c] = b[c] + [d]
+           ~~~~~^~~~~
+TypeError: unsupported operand type(s) for +: 'int' and 'list'

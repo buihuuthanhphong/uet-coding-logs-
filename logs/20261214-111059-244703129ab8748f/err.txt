@@ -1,0 +1,5 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-fqes8fs6\main.py", line 1, in <module>
+    a = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'a'
