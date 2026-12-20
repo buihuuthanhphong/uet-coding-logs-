@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-uylxv1l6\main.py", line 1, in <module>
+    nums = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[10,'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-9wqufk1i\main.py", line 1, in <module>
+    nums = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[0,'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-fhrc3jx8\main.py", line 1, in <module>
+    nums = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[7,'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-cnaofl7f\main.py", line 1, in <module>
+    nums = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-x6irmk1i\main.py", line 1, in <module>
+    nums = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-dd5uxc65\main.py", line 1, in <module>
+    nums = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[10,'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-sy8ejyms\main.py", line 1, in <module>
+    nums = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[0,'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_wibjsjb\main.py", line 1, in <module>
+    nums = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[7,'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-xj8_lxyh\main.py", line 1, in <module>
+    nums = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ul1b3wdi\main.py", line 1, in <module>
+    nums = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'

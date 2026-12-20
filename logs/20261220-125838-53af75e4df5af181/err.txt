@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-i0d6b2x1\main.py", line 9
+    if swap = False:
+       ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-q_6f2q_v\main.py", line 9
+    if swap = False:
+       ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-90f7g95q\main.py", line 9
+    if swap = False:
+       ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-k3r2h9ln\main.py", line 9
+    if swap = False:
+       ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-8nfcc7l0\main.py", line 9
+    if swap = False:
+       ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

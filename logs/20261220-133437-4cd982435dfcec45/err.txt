@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-aar5xsfh\main.py", line 19
+    e =*d.split()
+       ^^^^^^^^^^
+SyntaxError: can't use starred expression here
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-20ds8vxj\main.py", line 19
+    e =*d.split()
+       ^^^^^^^^^^
+SyntaxError: can't use starred expression here
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-k_b03cfw\main.py", line 19
+    e =*d.split()
+       ^^^^^^^^^^
+SyntaxError: can't use starred expression here
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-u61nnzfc\main.py", line 19
+    e =*d.split()
+       ^^^^^^^^^^
+SyntaxError: can't use starred expression here
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-z5_fn_qx\main.py", line 19
+    e =*d.split()
+       ^^^^^^^^^^
+SyntaxError: can't use starred expression here
+=== #6 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-6k4ltpha\main.py", line 19
+    e =*d.split()
+       ^^^^^^^^^^
+SyntaxError: can't use starred expression here
+=== #7 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-k9l6crg0\main.py", line 19
+    e =*d.split()
+       ^^^^^^^^^^
+SyntaxError: can't use starred expression here

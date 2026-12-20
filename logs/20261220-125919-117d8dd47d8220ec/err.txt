@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-y938u_mf\main.py", line 13
+    return(bubble_sort(arr))
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-53rfq754\main.py", line 13
+    return(bubble_sort(arr))
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_ojvu7gp\main.py", line 13
+    return(bubble_sort(arr))
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-2j4a369y\main.py", line 13
+    return(bubble_sort(arr))
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-tkeq9izd\main.py", line 13
+    return(bubble_sort(arr))
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: 'return' outside function

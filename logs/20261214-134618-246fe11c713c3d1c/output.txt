@@ -48,3 +48,33 @@
 1 xuat hien nhieu nhat, som nhat, 4 lan
 === #25 ===
 4 xuat hien nhieu nhat, som nhat, 5 lan
+=== #26 ===
+2 xuat hien nhieu nhat, som nhat, 3 lan
+=== #27 ===
+1 xuat hien nhieu nhat, som nhat, 3 lan
+=== #28 ===
+10 xuat hien nhieu nhat, som nhat, 4 lan
+=== #29 ===
+1 xuat hien nhieu nhat, som nhat, 4 lan
+=== #30 ===
+4 xuat hien nhieu nhat, som nhat, 5 lan
+=== #31 ===
+2 xuat hien nhieu nhat, som nhat, 3 lan
+=== #32 ===
+1 xuat hien nhieu nhat, som nhat, 3 lan
+=== #33 ===
+10 xuat hien nhieu nhat, som nhat, 4 lan
+=== #34 ===
+1 xuat hien nhieu nhat, som nhat, 4 lan
+=== #35 ===
+4 xuat hien nhieu nhat, som nhat, 5 lan
+=== #36 ===
+2 xuat hien nhieu nhat, som nhat, 3 lan
+=== #37 ===
+1 xuat hien nhieu nhat, som nhat, 3 lan
+=== #38 ===
+10 xuat hien nhieu nhat, som nhat, 4 lan
+=== #39 ===
+1 xuat hien nhieu nhat, som nhat, 4 lan
+=== #40 ===
+4 xuat hien nhieu nhat, som nhat, 5 lan
